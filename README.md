@@ -1,31 +1,35 @@
+<div align="center">
+
 # 🌿 Indian National Parks Explorer
 
-An interactive web application that provides information about India's National Parks. Users can explore parks, learn about wildlife, locations, biodiversity, and discover interesting facts through a clean and responsive interface.
+An interactive and responsive web application to explore the rich biodiversity of India's National Parks.
+
+[![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)]()
+[![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)]()
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)]()
+
+</div>
 
 ---
 
-## 🚀 Live Demo
+## 📖 About the Project
 
-🔗 **Website:** *(Paste your live website link here after deployment)*
-
-Example:
-
-https://your-project.vercel.app
+**Indian National Parks Explorer** is a simple and interactive website that allows users to discover information about India's famous national parks. The website provides an engaging way to learn about wildlife, biodiversity, locations, and the importance of conservation through a clean and user-friendly interface.
 
 ---
 
-## 📌 Features
+## ✨ Features
 
-- 🌳 Explore Indian National Parks
-- 🦁 Detailed information about each park
-- 📍 Easy navigation between pages
-- 📱 Fully responsive design
-- 🎨 Attractive and user-friendly interface
-- ⚡ Fast loading website
+- 🌿 Explore famous Indian National Parks
+- 🦁 Detailed park information
+- 📍 Easy navigation
+- 🎨 Clean and responsive UI
+- 💻 Beginner-friendly project
+- ⚡ Fast and lightweight website
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ Built With
 
 - HTML5
 - CSS3
@@ -36,54 +40,89 @@ https://your-project.vercel.app
 ## 📂 Project Structure
 
 ```
-National-Park
+National-Park/
 │
 ├── Examples.html
 ├── Info.html
 ├── README.md
-└── Assets (Images/CSS/JS if available)
+└── Assets/
 ```
 
 ---
 
-## 📷 Screenshots
+## 🚀 Getting Started
 
-### 🏠 Home Page
-
-*(Add screenshot here)*
-
-### 🌳 National Park Information
-
-*(Add screenshot here)*
-
----
-
-## ▶️ How to Run
-
-1. Clone the repository
+### Clone the Repository
 
 ```bash
 git clone https://github.com/Aakritiii65/National-Park.git
 ```
 
-2. Open the project folder
+### Navigate to the Project
 
 ```bash
 cd National-Park
 ```
 
-3. Open **Examples.html** in your browser.
+### Run the Project
+
+Simply open **Examples.html** in your browser.
 
 ---
 
-## 💡 Future Enhancements
+## 📸 Project Preview
 
-- 🔍 Search National Parks
-- 🗺️ Interactive Map Integration
-- ❤️ Favourite Parks
-- 🌙 Dark Mode
-- 📱 Better Mobile UI
-- 📍 State-wise Filter
+### 🏠 Home Page
+
+> Add a screenshot here.
+
+Example:
+
+```
+images/home.png
+```
+
+### 🌿 Park Information Page
+
+> Add another screenshot here.
+
+---
+
+## 🎯 Future Improvements
+
+- 🔍 Search functionality
+- 🗺️ Interactive maps
+- 📍 State-wise filtering
+- 🌙 Dark mode
+- ❤️ Favourite parks
+- 📱 Improved mobile experience
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create your feature branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Added new feature"
+```
+
+4. Push to GitHub
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
 
 ---
 
@@ -95,6 +134,16 @@ cd National-Park
 
 ---
 
-## ⭐ Support
+## ⭐ Show Your Support
 
-If you like this project, don't forget to ⭐ star this repository.
+If you found this project helpful, please consider giving it a ⭐ on GitHub.
+
+It helps motivate future improvements!
+
+---
+
+<div align="center">
+
+Made with ❤️ by **Aakriti Anand**
+
+</div>
